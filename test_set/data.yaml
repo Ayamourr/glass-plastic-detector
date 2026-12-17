@@ -1,0 +1,8 @@
+# MY OWN TEST SET - no training on these
+
+train: ../test/images
+val: ../test/images
+test: ../test/images
+
+nc: 2
+names: ['glass', 'plastic']
