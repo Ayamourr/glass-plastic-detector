@@ -1,0 +1,7 @@
+run,config,seed,threshold,test_map50,ap50_glass,ap50_plastic,test_precision,test_recall
+baseline_s0,baseline,0,0.49,0.256,0.51,0.001,0.17,0.39
+baseline_s1,baseline,1,0.39,0.25,0.5,0.0,0.166,0.441
+baseline_s2,baseline,2,0.44,0.254,0.505,0.004,0.174,0.407
+strongaug_s0,strongaug,0,0.48,0.194,0.384,0.005,0.165,0.356
+strongaug_s1,strongaug,1,0.42,0.22,0.434,0.005,0.174,0.415
+strongaug_s2,strongaug,2,0.57,0.265,0.529,0.0,0.238,0.339

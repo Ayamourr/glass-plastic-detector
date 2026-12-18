@@ -1,0 +1,4 @@
+valid -> train: Cup_Glass181_jpg.rf.5914d6e30cef885b00c5282b6be6663a.jpg (distance 2)
+valid -> train: R_5134_jpg.rf.a17465a6f6c548b1b9e7b0b358890abf.jpg (distance 6)
+valid -> train: glass-137_jpg.rf.d5fe81f341b9facc761dfbc9208b9069.jpg (distance 8)
+valid -> train: resized_plastic157_0_jpg.rf.f48b51c25cfc45a6e23e7f805208bd32.jpg (distance 8)

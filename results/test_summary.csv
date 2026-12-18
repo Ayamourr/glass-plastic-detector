@@ -1,0 +1,3 @@
+config,mean,std
+baseline,0.253,0.003
+strongaug,0.226,0.036

@@ -1,0 +1,7 @@
+time,run,config,seed,epochs,imgsz,batch,augment,minutes,status,note
+2026-12-18T08:50:44,baseline_s0,baseline,0,30,640,16,{},14.1,ok,
+2026-12-18T09:04:28,baseline_s1,baseline,1,30,640,16,{},13.7,ok,
+2026-12-18T09:18:22,baseline_s2,baseline,2,30,640,16,{},13.9,ok,
+2026-12-18T09:32:19,strongaug_s0,strongaug,0,30,640,16,"{'hsv_v': 0.7, 'hsv_s': 0.9, 'degrees': 15, 'translate': 0.2, 'scale': 0.8}",13.9,ok,
+2026-12-18T09:46:51,strongaug_s1,strongaug,1,30,640,16,"{'hsv_v': 0.7, 'hsv_s': 0.9, 'degrees': 15, 'translate': 0.2, 'scale': 0.8}",14.5,ok,
+2026-12-18T10:01:22,strongaug_s2,strongaug,2,30,640,16,"{'hsv_v': 0.7, 'hsv_s': 0.9, 'degrees': 15, 'translate': 0.2, 'scale': 0.8}",14.5,ok,
